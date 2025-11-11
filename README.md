@@ -2,8 +2,7 @@
 
 A production-quality video streaming player built with **vanilla JavaScript**. Features adaptive bitrate streaming (ABR), MediaSource Extensions (MSE), and real-time analytics for local testing with Docker and MinIO.
 
-![License](https://img.shields.io/badge/license-MIT-blue)
-![JavaScript](https://img.shields.io/badge/javascript-ES6+-green)
+https://github.com/user-attachments/assets/ef7590ef-488f-493a-bc2f-34f99e815654
 
 ## ✨ Features
 
